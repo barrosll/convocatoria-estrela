@@ -1,10 +1,10 @@
 {
   "games": {
     "sabado": {
-      "local": "Academia de Futebol do Barreirense ",
-      "adversario": "G.D.Alfarim e F.C.Barreirense ",
-      "data": "14/11/2026",
-      "horario": "16:00",
+      "local": "",
+      "adversario": "Brejos  Azeitão ",
+      "data": "05/12/026",
+      "horario": "11:45",
       "staff": "Bento  961842363  /  Hélder  919228079",
       "players": [
         {
@@ -58,32 +58,17 @@
           "call": true
         },
         {
-          "id": "p7bd0680",
-          "name": "Théo",
+          "id": "puqa1n0s",
+          "name": "Bernardo",
           "call": true
         },
         {
-          "id": "ppjjihm2",
-          "name": "Afonso",
-          "call": true
-        },
-        {
-          "id": "pkwaf5h6",
-          "name": "André",
-          "call": true
-        },
-        {
-          "id": "p7oqofl9",
-          "name": "Léo",
-          "call": true
-        },
-        {
-          "id": "pqapn24p",
-          "name": "Kevin",
+          "id": "pnluru5x",
+          "name": "Santiago 2018",
           "call": true
         }
       ],
-      "concentracao": "15:00"
+      "concentracao": "11"
     },
     "domingo": {
       "data": "",
