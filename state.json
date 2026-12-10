@@ -1,10 +1,10 @@
 {
   "games": {
     "sabado": {
-      "local": "Campo do Centro Cultural e Desportivo dos Brejos de Azeitão (CCDBA)",
-      "adversario": "CCD Brejos  Azeitão ",
-      "data": "05/12/026",
-      "horario": "11:45",
+      "local": "Campo Municipal Estrela Afonsoeirense ",
+      "adversario": "Nani FA",
+      "data": "12/12/026",
+      "horario": "11:00",
       "staff": "Bento  961842363  /  Hélder  919228079",
       "players": [
         {
@@ -38,23 +38,8 @@
           "call": true
         },
         {
-          "id": "pt8thxyy",
-          "name": "João",
-          "call": true
-        },
-        {
-          "id": "p3x6h99g",
-          "name": "Tiago",
-          "call": true
-        },
-        {
           "id": "p7no1ll2",
           "name": "Nuno",
-          "call": true
-        },
-        {
-          "id": "pscj4zrh",
-          "name": "Gustavo",
           "call": true
         },
         {
@@ -66,9 +51,24 @@
           "id": "pnluru5x",
           "name": "Santiago 2018",
           "call": true
+        },
+        {
+          "id": "p2qxnq4r",
+          "name": "Afonso",
+          "call": true
+        },
+        {
+          "id": "phfuw8fs",
+          "name": "Léo",
+          "call": true
+        },
+        {
+          "id": "pux3j30a",
+          "name": "André",
+          "call": true
         }
       ],
-      "concentracao": "11:00"
+      "concentracao": "10:10"
     },
     "domingo": {
       "data": "",
