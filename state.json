@@ -1,9 +1,9 @@
 {
   "games": {
     "sabado": {
-      "local": "Campo Municipal Estrela Afonsoeirense ",
-      "adversario": "Nani FA",
-      "data": "12/12/2026",
+      "local": "Campo Nº 2 Complexo Vitória Futebol Clube",
+      "adversario": "Vitoria Futebol Clube ",
+      "data": "19/12/2026",
       "horario": "11:00",
       "staff": "Bento  961842363  /  Hélder  919228079",
       "players": [
@@ -43,11 +43,6 @@
           "call": true
         },
         {
-          "id": "puqa1n0s",
-          "name": "Bernardo",
-          "call": true
-        },
-        {
           "id": "pnluru5x",
           "name": "Santiago 2018",
           "call": true
@@ -63,8 +58,13 @@
           "call": true
         },
         {
-          "id": "pux3j30a",
-          "name": "André",
+          "id": "plg7u90r",
+          "name": "Tiago",
+          "call": true
+        },
+        {
+          "id": "p7ogi4ao",
+          "name": "Rafa",
           "call": true
         }
       ],
